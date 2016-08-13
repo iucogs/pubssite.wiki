@@ -7,10 +7,10 @@
 - Production configuration: `/var/pubs/pubssite/production.ini`
 
 ## Update procedure:
-1.  Login as `pubs@mind2.cogs.indiana.edu`
+1.  `ssh pubs@mind2.cogs.indiana.edu`
 2.  `cd /var/pubs/pubssite/`
 3.  `git pull`
-4.  Close the ssh session.
+4.  Close the ssh session by pressing Ctrl+D.
 5.  Login as your user on mind2.cogs.indiana.edu.
 6.  Run `sudo apachectl restart` to restart the apache instance
 
