@@ -2,16 +2,25 @@
 JSON FORMAT: 
 
 { "collection_name" (string)
-  "user_id"  (int)
+
+ "user_id"  (int)
+
   "submitter" (string)
+
   "owner" (string)
+
   "cit_ids" (list of ints) }
 
 example : 
+
 { "collection_name" : "CAPubs"
+
   "user_id" : 0 
+
   "submitter" : "tgennaro"
+
   "owner" : "colallen"
+
   "cit_ids" : [1,2,3,4,5,6] }
 
 
