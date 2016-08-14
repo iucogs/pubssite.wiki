@@ -1,5 +1,5 @@
 
-JSON FORMAT: 
+**JSON FORMAT: **
 
 { "collection_name" (string)
 
@@ -11,7 +11,7 @@ JSON FORMAT:
 
   "cit_ids" (list of ints) }
 
-example : 
+**example : **
 
 { "collection_name" : "CAPubs"
 
