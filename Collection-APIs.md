@@ -48,3 +48,15 @@ ACTION: adds new citations in an existing collection by updating the member_of_c
 OUTPUT: returns "success" if successful
 
 json_format example : {"coll_id" : 23 , "cit_ids": [65, 76]}
+
+**merge_collections(request)**
+
+request_method = 'POST' , route_name= 'merge_collections', route= '/collection/merge'
+
+INPUT: json_body ( request.json_body)
+
+ACTION: merges collection into a new collection / existing collection
+
+OUTPUT: returns "success" if successful
+
+json_format example :{"collections_to_merge": [913,914] , "pivot_collection": 912 , "new_collection_name": "None"}
