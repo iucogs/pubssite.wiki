@@ -59,4 +59,11 @@ ACTION: merges collection into a new collection / existing collection
 
 OUTPUT: returns "success" if successful
 
-json_format example :{"collections_to_merge": [913,914] , "pivot_collection": 912 , "new_collection_name": "None"}
+json_format example :
+{"collections_to_merge": [913,914] ,
+ "pivot_collection": 912 , 
+"new_collection_name": None
+"user_id" : None
+"submitter": None
+"owner" : None
+}
