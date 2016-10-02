@@ -58,6 +58,7 @@ OUTPUT: returns "success" if successful
   "coll_id" : 23 , 
   "cit_ids": [65, 76]
 }
+```
 
 **merge_collections(request)**
 request_method = 'POST' , route_name= 'merge_collections', route= '/collection/merge'
